@@ -1,0 +1,198 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-lg);
+    min-height: 72px;
+    padding: var(--spacing-md) clamp(var(--spacing-lg), 5vw, 64px);
+    background-color: var(--header-bg);
+    color: var(--header-text);
+}
+
+.site-name {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-heading-2);
+    font-weight: var(--font-weight-bold);
+}
+
+.site-header nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(var(--spacing-sm), 2vw, var(--spacing-lg));
+}
+
+.site-header nav a {
+    color: var(--header-text);
+    font-weight: var(--font-weight-bold);
+    text-decoration: none;
+}
+
+.nav-cta {
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: var(--border-width) solid var(--header-text);
+    border-radius: var(--radius-full);
+}
+
+main {
+    width: min(1120px, calc(100% - 2 * var(--spacing-lg)));
+    margin-inline: auto;
+    padding-block: clamp(var(--spacing-lg), 6vw, 56px);
+}
+
+.dashboard-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--spacing-lg);
+    padding-block-end: var(--spacing-lg);
+    border-block-end: var(--border-width) solid var(--color-border);
+}
+
+.dashboard-header h1 {
+    margin-block-end: var(--spacing-xs);
+}
+
+.dashboard-header p {
+    margin: 0;
+    color: var(--color-text-muted);
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    white-space: nowrap;
+}
+
+.status-badge {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-full);
+    background-color: var(--color-accent);
+    color: var(--header-text);
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-bold);
+}
+
+.status-label {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-caption);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.btn {
+    min-height: 44px;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: var(--border-width) solid transparent;
+    border-radius: var(--radius-md);
+    font: inherit;
+    font-weight: var(--font-weight-bold);
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--color-accent);
+    color: var(--header-text);
+}
+
+.btn-secondary {
+    border-color: var(--color-border-strong);
+    background-color: var(--color-surface);
+    color: var(--color-text);
+}
+
+.btn-ghost {
+    border-color: transparent;
+    background-color: transparent;
+    color: var(--color-link);
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+    gap: var(--spacing-lg);
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    min-height: 220px;
+    padding: var(--spacing-lg);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-surface);
+    box-shadow: 0 2px 8px var(--shadow-color);
+}
+
+.card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+}
+
+.card-header h2 {
+    margin: 0;
+}
+
+.card-tag {
+    flex-shrink: 0;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-full);
+    background-color: var(--accent-200);
+    color: var(--accent-800);
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-bold);
+}
+
+.card-tag--active {
+    background-color: var(--seed-accent);
+    color: var(--header-text);
+}
+
+.card-tag--pending {
+    background-color: var(--color-border);
+    color: var(--color-text-muted);
+}
+
+.card p {
+    flex: 1;
+    color: var(--color-text-muted);
+}
+
+.card-link {
+    align-self: flex-start;
+    color: var(--color-link);
+    font-weight: var(--font-weight-bold);
+}
+
+@media (max-width: 700px) {
+    .site-header,
+    .dashboard-header {
+        align-items: flex-start;
+    }
+
+    .site-header,
+    .dashboard-header {
+        flex-direction: column;
+    }
+
+    .site-header nav {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .status {
+        flex-wrap: wrap;
+        white-space: normal;
+    }
+}
