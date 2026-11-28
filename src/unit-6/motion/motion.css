@@ -70,9 +70,14 @@
 
    /* Cards */
    .card {
-      transition-property: border-color, box-shadow, transform;
+      transition-property: opacity, border-color, box-shadow, transform;
       transition-duration: 220ms;
       transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+
+      @starting-style {
+         opacity: 0;
+         transform: translateY(12px);
+      }
 
       &:hover,
       &:focus-within {
@@ -95,34 +100,6 @@
       }
    }
 
-   .dashboard-header {
-      position: relative;
-
-      &::after {
-         position: absolute;
-         width: 8px;
-         height: 8px;
-         border-radius: 50%;
-         background: var(--header-text);
-         box-shadow: 0 0 8px 3px var(--color-accent-hover);
-         content: "";
-         offset-position: right 14px top 1px;
-         offset-anchor: center;
-         offset-path: ray(270deg sides);
-         offset-rotate: 0deg;
-         animation-name: header-dot-sweep;
-         animation-duration: 3s;
-         animation-timing-function: ease-in-out;
-         animation-iteration-count: infinite;
-         animation-direction: alternate;
-      }
-   }
-
-   @keyframes header-dot-sweep {
-      to {
-         offset-distance: 100%;
-      }
-   }
 
    @keyframes status-pulse {
       from {
