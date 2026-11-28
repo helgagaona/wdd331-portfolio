@@ -229,3 +229,4 @@ To rebuild it automatically while editing the Tailwind demo, run
 - [Form Control Styling Demo](src/unit-5/form-controls.html)
 - [Resume](src/unit-5/resume.html) — includes print styles in [resume.css](src/unit-5/resume.css) and a styled contact form.
 - [Motion Dashboard](src/unit-6/motion/index.html)
+- [Display Transitions Demo](src/unit-6/demo/index.html) — entry and exit animations with `@starting-style` and `allow-discrete`.

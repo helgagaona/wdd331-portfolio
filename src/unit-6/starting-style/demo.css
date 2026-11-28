@@ -1,0 +1,60 @@
+/* Basic page styles */
+body {
+    max-width: 30rem;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    font-family: system-ui, sans-serif;
+    font-size: 1.25rem;
+}
+
+button {
+    padding: 0.75rem 1.25rem;
+    font: inherit;
+}
+
+/* Visible state */
+.notification {
+    display: block;
+    margin-block: 1rem;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    background-color: #c0267e;
+    color: white;
+
+    opacity: 1;
+    transform: translateY(0);
+
+    /* 1. TRANSITION */
+    transition: opacity 1s, transform 1s, display 1s;
+
+    /* 2. EXIT */
+    transition-behavior: allow-discrete;
+
+    /* 3. ENTRY */
+     @starting-style {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+}
+
+/* Hidden state */
+.notification[hidden] {
+    display: none;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+/* 4. REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    .notification {
+        transition: none;
+    }
+}
+
+/* Only the transition part of a popover */
+[popover] {
+  transition:
+    opacity 300ms,
+    display 300ms allow-discrete,
+    overlay 300ms allow-discrete;
+}
