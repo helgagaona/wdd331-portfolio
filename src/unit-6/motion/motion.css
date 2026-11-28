@@ -1,0 +1,156 @@
+@media (prefers-reduced-motion: no-preference) {
+   /* Navigation links */
+   nav a {
+      transition-property: color, transform;
+      transition-duration: 180ms;
+      transition-timing-function: ease-out;
+
+      &:hover,
+      &:focus-visible {
+         color: var(--color-accent-hover);
+         transform: translateY(-2px);
+      }
+   }
+
+   .nav-cta {
+      transition-property: color, background-color, border-color, box-shadow, transform;
+      transition-duration: 220ms;
+      transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+
+      &:hover,
+      &:focus-visible {
+         color: var(--header-text);
+         background-color: var(--color-accent-hover);
+         border-color: var(--color-accent-hover);
+         box-shadow: 0 6px 14px var(--shadow-color);
+         transform: translateY(-3px);
+      }
+   }
+
+   /* Buttons */
+   .btn-primary {
+      transition-property: background-color, border-color, box-shadow, transform;
+      transition-duration: 240ms;
+      transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+
+      &:hover,
+      &:focus-visible {
+         background-color: var(--color-accent-hover);
+         border-color: var(--color-accent-hover);
+         box-shadow: 0 8px 18px var(--shadow-color);
+         transform: translateY(-4px);
+      }
+   }
+
+   .btn-secondary {
+      transition-property: background-color, border-color, color, transform;
+      transition-duration: 200ms;
+      transition-timing-function: ease-out;
+
+      &:hover,
+      &:focus-visible {
+         background-color: var(--color-accent);
+         border-color: var(--color-accent);
+         color: var(--header-text);
+         transform: translateY(-2px);
+      }
+   }
+
+   .btn-ghost {
+      transition-property: background-color, color;
+      transition-duration: 160ms;
+      transition-timing-function: ease-in-out;
+
+      &:hover,
+      &:focus-visible {
+         background-color: var(--accent-200);
+         color: var(--accent-800);
+      }
+   }
+
+   /* Cards */
+   .card {
+      transition-property: border-color, box-shadow, transform;
+      transition-duration: 220ms;
+      transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+
+      &:hover,
+      &:focus-within {
+         border-color: var(--color-accent);
+         box-shadow: 0 12px 24px var(--shadow-color);
+         transform: translateY(-6px);
+      }
+
+      .card-link {
+         transition-property: color, text-decoration-color, transform;
+         transition-duration: 160ms;
+         transition-timing-function: ease-out;
+
+         &:hover,
+         &:focus-visible {
+            color: var(--color-accent);
+            text-decoration-color: var(--color-accent);
+            transform: translateX(3px);
+         }
+      }
+   }
+
+   .dashboard-header {
+      position: relative;
+
+      &::after {
+         position: absolute;
+         width: 8px;
+         height: 8px;
+         border-radius: 50%;
+         background: var(--header-text);
+         box-shadow: 0 0 8px 3px var(--color-accent-hover);
+         content: "";
+         offset-position: right 14px top 1px;
+         offset-anchor: center;
+         offset-path: ray(270deg sides);
+         offset-rotate: 0deg;
+         animation-name: header-dot-sweep;
+         animation-duration: 3s;
+         animation-timing-function: ease-in-out;
+         animation-iteration-count: infinite;
+         animation-direction: alternate;
+      }
+   }
+
+   @keyframes header-dot-sweep {
+      to {
+         offset-distance: 100%;
+      }
+   }
+
+   @keyframes status-pulse {
+      from {
+         opacity: 1;
+         transform: scale(1);
+      }
+
+      to {
+         opacity: 0.82;
+         transform: scale(1.2);
+      }
+   }
+
+   .status-badge {
+      animation-name: status-pulse;
+      animation-duration: 1s;
+      animation-timing-function: ease-in-out;
+      animation-iteration-count: infinite;
+      animation-direction: alternate;
+   }
+}
+
+/* Reduced-motion alternative: no loop, still visibly active. */
+@media (prefers-reduced-motion: reduce) {
+   .status-badge {
+      border: var(--border-width) solid var(--header-text);
+      box-shadow: 0 0 0 3px var(--color-accent-hover);
+      opacity: 1;
+      transform: none;
+   }
+}

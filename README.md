@@ -228,3 +228,4 @@ To rebuild it automatically while editing the Tailwind demo, run
 - [Variable Font Axes Demo](src/unit-5/variable-font-axes.html)
 - [Form Control Styling Demo](src/unit-5/form-controls.html)
 - [Resume](src/unit-5/resume.html) — includes print styles in [resume.css](src/unit-5/resume.css) and a styled contact form.
+- [Motion Dashboard](src/unit-6/motion/index.html)
