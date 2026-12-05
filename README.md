@@ -204,7 +204,7 @@ To rebuild it automatically while editing the Tailwind demo, run
 
 ## Pages
 
-- [Home](index.html)
+- [Home](index.html) — portfolio landing page with an accessible inline SVG icon sprite.
 - [Unit 1 Overview](src/unit-1/unit-1.html)
 - [Custom Properties and Nesting](src/unit-1/custom-properties/index.html)
 - [Unit 2 Overview](src/unit-2/unit-2.html)

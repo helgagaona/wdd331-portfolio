@@ -12,11 +12,70 @@
 </head>
 
 <body>
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+        <symbol id="icon-layout" viewBox="0 0 24 24">
+            <rect width="18" height="7" x="3" y="3" rx="1" />
+            <rect width="9" height="7" x="3" y="14" rx="1" />
+            <rect width="5" height="7" x="16" y="14" rx="1" />
+        </symbol>
+        <symbol id="icon-layers" viewBox="0 0 24 24">
+            <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+            <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+            <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+        </symbol>
+        <symbol id="icon-swatch" viewBox="0 0 24 24">
+            <path d="M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z" />
+            <path d="M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7" />
+            <path d="M7 17h.01" />
+            <path d="m11 8 2.3-2.3a2.4 2.4 0 0 1 3.404.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.434L9.9 19.8" />
+        </symbol>
+        <symbol id="icon-grid" viewBox="0 0 24 24">
+            <rect width="7" height="7" x="3" y="3" rx="1"/>
+            <rect width="7" height="7" x="14" y="3" rx="1"/>
+            <rect width="7" height="7" x="14" y="14" rx="1"/>
+            <rect width="7" height="7" x="3" y="14" rx="1"/>
+        </symbol>
+        <symbol id="icon-type" viewBox="0 0 24 24">
+            <path d="M4 20h16"/>
+            <path d="m6 16 6-12 6 12"/>
+            <path d="M8 12h8"/>
+        </symbol>
+        <symbol id="icon-motion" viewBox="0 0 24 24">
+            <path d="M6 12H2"/>
+            <path d="M7.338 17H4"/>
+            <path d="M7.338 7H3.5"/>
+            <circle cx="16" cy="12" r="6"/>
+        </symbol>
+        <symbol id="icon-wand" viewBox="0 0 24 24">
+            <path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"/>
+            <path d="m14 7 3 3"/>
+            <path d="M5 6v4"/>
+            <path d="M19 14v4"/>
+            <path d="M10 2v2"/>
+            <path d="M7 8H3"/>
+            <path d="M21 16h-4"/>
+            <path d="M11 3H9"/>
+        </symbol>
+        <symbol id="icon-git-branch" viewBox="0 0 24 24">
+            <path d="M15 6a9 9 0 0 0-9 9V3" />
+            <circle cx="18" cy="6" r="3" />
+            <circle cx="6" cy="18" r="3" />
+        </symbol>
+    </svg>
     <header>
         <nav class="site-nav">
             <ul>
                 <li><a href="https://www.linkedin.com/in/helga-a-gaona" target="_blank">LinkedIn</a></li>
-                <li><a href="https://github.com/helgagaona/wdd331-portfolio" target="_blank">GitHub Source Code</a></li>
+                <li>
+                    <a href="https://github.com/helgagaona/wdd331-portfolio" target="_blank" aria-label="GitHub source code repository">
+                        <svg class="icon" viewBox="0 0 24 24" width="24" height="24"
+                            fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true" focusable="false">
+                            <use href="#icon-git-branch"></use>
+                        </svg>
+                    </a>
+                </li>
             </ul>
             <details class="theme-menu">
                 <summary class="theme-control">
@@ -48,55 +107,105 @@
         <p>I'm a web developer passionate about creating interactive and user-friendly websites. This portfolio showcases my work and skills.</p>
         <div class="cards-home">
             <div class="unit">
-                <h2>Unit 1</h2>
+                
                 <div class="card">
-                    <p>Custom properties and CSS nesting.</p>
+                    <svg class="icon" viewBox="0 0 24 24" width="24" height="24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" focusable="false">
+                        <use href="#icon-layout"></use>
+                    </svg>
+                    <h2>Unit 1</h2>
+                    <p>Introduction, custom properties and CSS nesting.</p>
                     <div class="card-action"><a href="./src/unit-1/unit-1.html">Explore Unit 1</a><span>Unit</span></div>
                 </div>
             </div>
             <div class="unit">
-                <h2>Unit 2</h2>
+                
                 <div class="card">
+                    <svg class="icon" viewBox="0 0 24 24" width="24" height="24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" focusable="false">
+                        <use href="#icon-layers"></use>
+                    </svg>
+                    <h2>Unit 2</h2>
                     <p>Layered components, Tailwind, PostCSS, and Shadow DOM.</p>
                     <div class="card-action"><a href="./src/unit-2/unit-2.html">Explore Unit 2</a><span>Unit</span></div>
                 </div>
             </div>
             <div class="unit">
-                <h2>Unit 3</h2>
+                
                 <div class="card">
+                    <svg class="icon" viewBox="0 0 24 24" width="24" height="24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" focusable="false">
+                        <use href="#icon-swatch"></use>
+                    </svg>
+                    <h2>Unit 3</h2>
                     <p>Modern color, visual effects, and CSS shapes.</p>
                     <div class="card-action"><a href="./src/unit-3/unit-3.html">Explore Unit 3</a><span>Unit</span></div>
                 </div>
             </div>
             <div class="unit">
-                <h2>Unit 4</h2>
+                
                 <div class="card">
+                    <svg class="icon" viewBox="0 0 24 24" width="24" height="24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" focusable="false">
+                        <use href="#icon-grid"></use>
+                    </svg>
+                    <h2>Unit 4</h2>
                     <p>Grid layouts, subgrid, container queries, and sticky positioning.</p>
                     <div class="card-action"><a href="./src/unit-4/unit-4.html">Explore Unit 4</a><span>Unit</span></div>
                 </div>
             </div>
             <div class="unit">
-                <h2>Unit 5</h2>
+                
                 <div class="card">
+                    <svg class="icon" viewBox="0 0 24 24" width="24" height="24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" focusable="false">
+                        <use href="#icon-type"></use>
+                    </svg>
+                    <h2>Unit 5</h2>
                     <p>Variable fonts, font axes, and optical sizing.</p>
                     <div class="card-action"><a href="./src/unit-5/index.html">Explore Unit 5</a><span>Unit</span></div>
                 </div>
             </div>
             <div class="unit">
-                <h2>Unit 6</h2>
+                
                 <div class="card">
-                    <p>Motion design with transitions, keyframe animations, and reduced-motion support.</p>
+                    <svg class="icon" viewBox="0 0 24 24" width="24" height="24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" focusable="false">
+                        <use href="#icon-motion"></use>
+                    </svg>
+                    <h2>Unit 6</h2>
+                    <p>Motion design with transitions, animations, and reduced-motion.</p>
                     <div class="card-action"><a href="./src/unit-6/index.html">Explore Unit 6</a><span>Unit</span></div>
                 </div>
             </div>
             <div class="unit">
-                <h2>Unit 7</h2>
+                
                 <div class="card">
+                    <svg class="icon" viewBox="0 0 24 24" width="24" height="24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" focusable="false">
+                        <use href="#icon-wand"></use>
+                    </svg>
+                    <h2>Unit 7</h2>
                     <p>A reimagined home page for BYU-Idaho.</p>
                     <div class="card-action"><a href="./src/unit-7/reimagined-home/index.html">Explore Unit 7</a><span>Unit</span></div>
                 </div>
             </div>
         </div>
     </main>
+    
 </body>
 </html>
