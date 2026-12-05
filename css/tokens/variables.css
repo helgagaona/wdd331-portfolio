@@ -72,6 +72,7 @@
     --glass-panel-max-width: 40rem;
     --glass-backdrop-filter: blur(12px) saturate(1.5);
     --shape-image-width: 20rem;
+    --card-min-height: 14rem;
 
     /* Gradients */
     --vignette-overlay: radial-gradient(

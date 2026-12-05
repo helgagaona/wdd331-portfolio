@@ -23,6 +23,8 @@
          padding: var(--spacing-md);
          line-height: var(--line-height-body);
          font-size: var(--font-size-body);
+         min-height: var(--card-min-height);
+         justify-content: space-between;
 
          .card-action {
             display: grid;
