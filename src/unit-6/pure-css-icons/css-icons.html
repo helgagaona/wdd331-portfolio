@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure CSS Icons Demo - Helga Gaona</title>
+    <link rel="stylesheet" href="css-icons.css">
+</head>
+<body>
+
+    <h1>Pure CSS Icons</h1>
+    <p>Four icons. No SVG, no image files, no extra markup.</p>
+
+    <h2>1. Border triangle</h2>
+    <p>Zero width, zero height, three transparent borders.</p>
+    <div class="arrow-down"></div>
+
+    <h2>2. Rotated border chevron</h2>
+    <p>Two borders on a small square, then rotated 45 degrees.</p>
+    <span class="chevron"></span>
+
+    <h2>3. Plus sign with ::before and ::after</h2>
+    <p>Two absolutely positioned pseudo-element bars.</p>
+    <span class="plus"></span>
+
+    <h2>4. Hamburger to close morph</h2>
+    <p>The element is the middle bar, ::before is the top bar, ::after is the bottom bar.</p>
+    <button type="button" class="menu-button" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="hamburger"></span>
+    </button>
+
+    <h2>currentColor inheritance</h2>
+    <p>Same icons, different parent color. Nothing changes but the <code>color</code> property.</p>
+    <div class="tinted">
+        <div class="arrow-down"></div>
+        <span class="chevron"></span>
+        <span class="plus"></span>
+    </div>
+
+    <script>
+        const menuButton = document.querySelector('.menu-button');
+        const hamburger = menuButton.querySelector('.hamburger');
+
+        menuButton.addEventListener('click', () => {
+            const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+            menuButton.setAttribute('aria-expanded', String(!isOpen));
+            hamburger.classList.toggle('is-open', !isOpen);
+        });
+    </script>
+
+</body>
+</html>

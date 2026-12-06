@@ -1,0 +1,157 @@
+/* Pure CSS Icons - Unit 6
+   Every icon uses currentColor, so it inherits color from its parent. */
+
+body {
+    font-family: system-ui, sans-serif;
+    color: #222;
+    margin: 2rem;
+    line-height: 1.5;
+}
+
+
+/* 1. BORDER TRIANGLE
+   The box is 0x0, so the borders are the only thing painted.
+   Borders meet at 45 degree miters, so each border is a triangle.
+   Three transparent + one colored = one visible triangle. */
+.arrow-down {
+    width: 0px;
+    height: 0px;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 14px solid currentColor;
+}
+
+
+/* 2. ROTATED BORDER CHEVRON
+   Two adjacent borders on a small square make an L shape.
+   Rotating the element points the L in any direction:
+   45deg = right, 135deg = down, 225deg = left, 315deg = up. */
+.chevron {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-top: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+    transform: rotate(315deg);
+}
+
+
+/* 3. PLUS SIGN - ::before AND ::after AS EXTRA LAYERS
+   The element itself paints nothing. It is only the positioning
+   context. ::before is the horizontal bar, ::after is the vertical bar.
+   position: absolute is what lets both bars sit on top of each other
+   instead of stacking in normal flow. */
+.plus {
+    position: relative;
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+}
+
+.plus::before,
+.plus::after {
+    content: '';
+    position: absolute;
+    background: currentColor;
+}
+
+.plus::before {
+    top: 11px;
+    left: 0;
+    width: 24px;
+    height: 2px;
+}
+
+.plus::after {
+    top: 0;
+    left: 11px;
+    width: 2px;
+    height: 24px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 4. HAMBURGER TO CLOSE MORPH
+   Three surfaces from one element:
+   the element = middle bar, ::before = top bar, ::after = bottom bar. */
+.menu-button {
+    background: none;
+    border: 0px;
+    color: inherit;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.hamburger,
+.hamburger::before,
+.hamburger::after {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: currentColor;
+    border-radius: 2px;
+    transition:
+        transform 300ms ease-in-out,
+        background 300ms ease-in-out,
+        top 300ms ease-in-out;
+}
+
+.hamburger {
+    position: relative;
+}
+
+.hamburger::before,
+.hamburger::after {
+    content: '';
+    position: absolute;
+    left: 0;
+}
+
+.hamburger::before { top: -8px; }
+.hamburger::after  { top:  8px; }
+
+/* Open state: middle bar disappears, outer bars slide to center and cross. */
+.hamburger.is-open {
+    background: transparent;
+}
+
+.hamburger.is-open::before {
+    top: 0;
+    transform: rotate(45deg);
+}
+
+.hamburger.is-open::after {
+    top: 0;
+    transform: rotate(-45deg);
+}
+
+
+/* currentColor demo: only the parent color changes. */
+.tinted {
+    color: #006ab1;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+
+/* REDUCED MOTION GUARD
+   The icon still toggles, it just snaps instead of animating. */
+@media (prefers-reduced-motion: reduce) {
+    .hamburger,
+    .hamburger::before,
+    .hamburger::after {
+        transition: none;
+    }
+}

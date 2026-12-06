@@ -230,3 +230,4 @@ To rebuild it automatically while editing the Tailwind demo, run
 - [Resume](src/unit-5/resume.html) — includes print styles in [resume.css](src/unit-5/resume.css) and a styled contact form.
 - [Motion Dashboard](src/unit-6/motion/index.html)
 - [Display Transitions Demo](src/unit-6/demo/index.html) — entry and exit animations with `@starting-style` and `allow-discrete`.
+- [Pure CSS Icons Demo](src/unit-6/pure-css-icons/css-icons.html) — border triangles, pseudo-element layers, `currentColor`, and a hamburger-to-close morph with a reduced-motion guard.
