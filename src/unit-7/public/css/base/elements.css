@@ -1,0 +1,16 @@
+body {
+  line-height: normal;
+}
+
+main {
+  display: block;
+  padding: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: inherit;
+  font-family: inherit;
+  line-height: inherit;
+}
