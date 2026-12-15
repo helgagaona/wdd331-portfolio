@@ -1,0 +1,123 @@
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--nav-gap);
+  height: var(--header-item-height);
+  padding: 0 var(--space-5);
+  border: 1px solid var(--nav-border);
+  border-radius: var(--header-radius);
+
+  a {
+    color: var(--nav-text);
+    font-size: var(--nav-size);
+    font-weight: var(--weight-semibold);
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    &:hover {
+      color: var(--nav-text-hover);
+    }
+  }
+
+  /* Mobile */
+  @media (max-width: 800px) {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    height: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+
+    a {
+      padding: var(--space-5) var(--space-2);
+      border-bottom: 1px solid var(--nav-border);
+      font-size: var(--menu-link-size);
+
+      &:hover {
+        background: var(--nav-border);
+        color: var(--nav-text);
+      }
+    }
+  }
+}
+
+/* Menu */
+.menu {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: var(--space-9);
+  width: auto;
+  overflow: visible;
+  border: 0;
+  background: none;
+  color: inherit;
+
+  /* Mobile */
+  @media (max-width: 800px) {
+    position: absolute;
+    inset: var(--menu-top) 0 auto;
+    display: none;
+    width: 100%;
+    padding: 0 var(--space-3) var(--space-6);
+    background: var(--menu-bg);
+    box-shadow: var(--menu-shadow);
+
+    &:popover-open {
+      display: block;
+    }
+
+    .btn-2 {
+      justify-content: center;
+      height: var(--space-12);
+      margin-top: var(--space-6);
+      font-size: var(--menu-link-size);
+    }
+  }
+}
+
+/* Hamburger button */
+.menu-btn {
+  display: none;
+  width: var(--space-12);
+  height: var(--space-12);
+  padding: var(--space-2);
+  border: 0;
+  border-radius: var(--radius-full);
+  background: none;
+  color: var(--nav-text);
+  cursor: pointer;
+
+  svg {
+    display: block;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+  }
+
+  .menu-btn__close {
+    display: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+  }
+
+  /* Show X when open */
+  &:has(+ .menu:popover-open) {
+    .menu-btn__open {
+      display: none;
+    }
+
+    .menu-btn__close {
+      display: inline;
+    }
+  }
+
+  @media (max-width: 800px) {
+    display: block;
+  }
+}

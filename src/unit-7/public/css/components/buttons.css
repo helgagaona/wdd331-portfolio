@@ -1,0 +1,97 @@
+.btn-1,
+.btn-2,
+.btn-3,
+.btn-4 {
+  display: flex;
+  align-items: center;
+  height: var(--header-item-height);
+  padding: 0 var(--space-5);
+  border-radius: var(--header-radius);
+  font-size: var(--nav-size);
+  font-weight: var(--weight-semibold);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Arrow buttons */
+.btn-1,
+.btn-3,
+.btn-4 {
+  gap: var(--space-2);
+  width: fit-content;
+  padding-left: var(--space-2);
+  text-transform: uppercase;
+
+  svg {
+    width: var(--space-6);
+    height: var(--space-6);
+    border-radius: var(--radius-full);
+    background: var(--btn-1-icon-bg);
+    fill: none;
+    stroke: var(--btn-1-icon);
+    stroke-width: 1.5;
+  }
+}
+
+.btn-1 {
+  background: var(--btn-1-bg);
+  color: var(--btn-1-text);
+
+  &:hover {
+    background: var(--btn-1-bg-hover);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 3px;
+  }
+}
+
+.btn-2 {
+  background: var(--btn-2-bg);
+  color: var(--btn-2-text);
+
+  &:hover {
+    background: var(--btn-2-bg-hover);
+    color: var(--btn-2-text-hover);
+  }
+}
+
+/* Outline button */
+.btn-3 {
+  border: 1px solid var(--btn-3-border);
+  color: var(--btn-3-text);
+
+  svg {
+    background: var(--btn-3-icon-bg);
+  }
+
+  &:hover {
+    background: var(--btn-3-bg-hover);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}
+
+/* Solid button */
+.btn-4 {
+  background: var(--btn-4-bg);
+  color: var(--btn-4-text);
+
+  svg {
+    background: var(--btn-4-icon-bg);
+    stroke: var(--btn-4-icon);
+  }
+
+  &:hover {
+    background: var(--btn-4-bg-hover);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}
