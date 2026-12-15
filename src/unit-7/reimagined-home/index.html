@@ -1,1 +1,251 @@
-Helga's Reimagined Home Page for BYU Idaho.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unofficial BYU-Idaho Homepage | Student Project</title>
+    <link rel="stylesheet" href="../../../css/main.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <a class="logo" href="index.html" aria-label="BYU-Idaho">
+        <img src="./../public/images/byui-logo.webp" alt="BYU-Idaho logo">
+      </a>
+
+      <!-- Mobile menu button -->
+      <button class="menu-btn" type="button" popovertarget="menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="menu-btn__open" d="M4 7h16M4 12h16M4 17h16" />
+          <path class="menu-btn__close" d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+
+      <div class="menu" id="menu" popover>
+        <nav class="nav" aria-label="Main">
+          <a href="https://www.byui.edu/about">About</a>
+          <a href="https://www.byui.edu/academics">Academics</a>
+          <a href="https://www.byui.edu/admissions/">Admissions</a>
+          <a href="https://www.byui.edu/student-life">Student Life</a>
+          <a href="https://www.byui.edu/cost-and-aid">Costs &amp; Aid</a>
+        </nav>
+
+        <a class="btn-2" href="https://my.byui.edu/">myBYUI</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="home-hero">
+      <div class="hero__container">
+        <h1>Christ-Centered. Student-Focused.</h1>
+        <div>
+          <p>Grow in faith, build real skills, and prepare for what comes next.</p>
+          <a class="btn-1" href="https://www.byui.edu/admissions/apply">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 12h10M13 8l4 4-4 4" />
+            </svg>
+            Apply now
+          </a>
+        </div>
+
+        <!-- Logo for light and dark mode -->
+        <picture class="hero__badge">
+          <source srcset="./../public/images/byui-logo-black.webp" media="(prefers-color-scheme: dark)">
+          <img src="./../public/images/byui-logo-blue.webp" alt="BYU-Idaho logo">
+        </picture>
+      </div>
+      <img class="hero__image" src="./../public/images/students-hugging.webp" alt="Two students laughing as they hug outside on campus">
+    </section>
+
+    <section class="about">
+      <div class="about__container">
+        <div class="about__gallery">
+          <img class="about__image" src="./../public/images/students-glow-necklaces.webp" alt="Two smiling students in BYU-Idaho shirts and blue glow necklaces">
+          <img class="about__image" src="./../public/images/devotional-handshake.webp" alt="A man in a suit shaking hands with students in a crowded auditorium">
+          <img class="about__image" src="./../public/images/ricks-gardens.jpg" alt="Three students planting flowers in the campus gardens">
+        </div>
+
+        <div>
+          <p class="tag">Why choose us?</p>
+          <h2>Develop Discipleship</h2>
+          <p class="about__text">You’ll grow not only in academic and professional skills, but also in faith, integrity, and other Christlike attributes.</p>
+
+          <ul class="about__list">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill-rule="evenodd" d="M7 3h10v2h3v3a4 4 0 0 1-4 4 5 5 0 0 1-3 2v3h3v3H8v-3h3v-3a5 5 0 0 1-3-2 4 4 0 0 1-4-4V5h3zM6 7v1a2 2 0 0 0 1 1.7V7zM17 7v2.7A2 2 0 0 0 18 8V7z" />
+              </svg>
+              On-time teaching &amp; learning
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3 1 8l11 5 9-4.1V15h2V8zM5 12.2V17c2 2 4.5 3 7 3s5-1 7-3v-4.8l-7 3.3z" />
+              </svg>
+              Expert &amp; experienced instructors
+            </li>
+          </ul>
+
+          <a class="btn-3" href="https://www.byui.edu/about">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 12h10M13 8l4 4-4 4" />
+            </svg>
+            About BYU-Idaho
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="campus">
+      <div class="campus__container">
+        <div class="campus__header">
+          <div>
+            <p class="tag">Life on campus</p>
+            <h2>There’s always something happening at BYU-Idaho.</h2>
+          </div>
+
+          <a class="btn-4" href="https://www.byui.edu/calendar/">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 12h10M13 8l4 4-4 4" />
+            </svg>
+            See all events
+          </a>
+        </div>
+
+        <div class="campus__cards">
+          <article class="card">
+            <img class="card__image" src="./../public/images/rascal-flatts.webp" alt="Rascal Flatts performing on stage in front of a sign with the band’s name">
+            <div class="card__body">
+              <p class="card__type">Event</p>
+              <h3><a href="https://www.byui.edu/newsroom/categories/campus-events">Rascal Flatts in concert</a></h3>
+              <p class="card__text">The country trio behind “Bless the Broken Road” performs live this spring.</p>
+              <div class="card__footer">
+                <p><strong>March 20, 2027</strong> BYU-Idaho Center</p>
+                <svg class="card__arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 12h10M13 8l4 4-4 4" />
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card__image" src="./../public/images/renlund.webp" alt="Portrait of Elder Dale G. Renlund">
+            <div class="card__body">
+              <p class="card__type">Event</p>
+              <h3><a href="https://www.byui.edu/speeches/upcoming-devotionals/january-19-2027">Devotional with Elder Renlund</a></h3>
+              <p class="card__text">Hear from Elder Dale G. Renlund of the Quorum of the Twelve Apostles.</p>
+              <div class="card__footer">
+                <p><strong>January 19, 2027</strong> Campus devotional</p>
+                <svg class="card__arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 12h10M13 8l4 4-4 4" />
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card__image" src="./../public/images/viking.webp" alt="BYUI Vikings logo: a Viking in a winged helmet">
+            <div class="card__body">
+              <p class="card__type">News</p>
+              <h3><a href="https://www.byui.edu/newsroom/announcements/byu-idaho-brings-back-the-viking-introducing-thor-to-a-new-generation">The Viking is back</a></h3>
+              <p class="card__text">Meet Thor, the new mascot with roots in the school’s Ricks College days.</p>
+              <div class="card__footer">
+                <p><strong>October 9, 2026</strong> Student life</p>
+                <svg class="card__arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 12h10M13 8l4 4-4 4" />
+                </svg>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="faq__container">
+        <div class="faq__header">
+          <p class="tag">Scholarship FAQ</p>
+          <h2>Answers to your questions, every step of the way.</h2>
+        </div>
+        <img class="faq__image" src="./../public/images/students-leaving-building.webp" alt="Students walking out of a campus building past a flower bed">
+
+        <div>
+          <details class="accordion" name="faq" open>
+            <summary>What types of scholarships are there?</summary>
+            <p>There are four main types: academic, need-based, talent, and returned missionary. Talent scholarships cover art, dance, theater, music, and journalism. <a href="https://www.byui.edu/financial-aid/explore-byui-scholarships">Compare scholarships</a></p>
+          </details>
+
+          <details class="accordion" name="faq">
+            <summary>What are the eligibility requirements?</summary>
+            <p>You must be admitted as a campus student, take at least 6 credits a semester, and have fewer than 140 total credits. Each scholarship also has its own rules, such as a minimum GPA. <a href="https://www.byui.edu/financial-aid/scholarships/academic">See GPA requirements</a></p>
+          </details>
+
+          <details class="accordion" name="faq">
+            <summary>Can international students get a scholarship?</summary>
+            <p>Yes. International students can qualify for academic, talent, and returned missionary scholarships, but not for need-based ones. <a href="https://www.byui.edu/financial-aid/what-scholarship-opportunities-are-there-for-international-students">Options for international students</a></p>
+          </details>
+
+          <details class="accordion" name="faq">
+            <summary>Do I need to apply?</summary>
+            <p>Academic and returned missionary scholarships are automatic. Need-based ones require the FAFSA, with priority if you finish it by March 1. For talent scholarships, apply to the department each year. <a href="https://www.byui.edu/financial-aid/need-based-scholarship">About need-based aid</a></p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="connect">
+      <div class="connect__container">
+        <div class="connect__main">
+          <a class="connect__logo" href="https://www.byui.edu/">
+            <img src="./../public/images/byui-logo.webp" alt="BYU-Idaho">
+          </a>
+
+          <svg class="connect__drawing" viewBox="0 0 424 322" aria-hidden="true">
+            <path d="M2 284C60 262 128 222 126 190C124 164 98 172 101 204C104 236 140 228 160 230C200 236 188 290 218 288C246 284 252 240 222 241C196 243 186 268 190 290C196 316 240 326 270 306C310 282 326 240 330 205C300 214 300 202 330 198C362 194 362 184 330 190C300 194 300 182 330 178C362 172 356 162 332 168C312 172 308 160 316 150C316 110 288 100 289 62C290 28 318 6 355 6C392 6 420 30 421 64C422 100 388 110 386 152C376 164 350 166 338 160C336 120 350 100 372 82C384 70 372 58 362 72C354 88 342 92 346 78C350 62 336 62 330 78C326 90 314 92 316 82" />
+          </svg>
+
+          <figure>
+            <blockquote>I design spacecraft electrical systems that put lunar landers on the moon.</blockquote>
+            <figcaption>
+              <div>
+                <strong>Michael Ashford ('20)</strong>
+                Computer Engineering Major
+                <p>Firefly Aerospace</p>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+        <img class="connect__image" src="./../public/images/michael-ashford.jpg" alt="Michael Ashford smiling in front of a gold lunar lander">
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <nav class="footer__links" aria-label="Quick links">
+        <a href="https://www.byui.edu/about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://www.byui.edu/human-resources/">Careers</a>
+        <a href="https://www.byui.edu/contact/">Contact</a>
+      </nav>
+
+      <p class="footer__label"><strong>Student project for WDD 331R.</strong> Not an official BYU-Idaho site.</p>
+
+      <div class="footer__social">
+        <a href="https://www.facebook.com/BYUID" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.6c-.4-.1-1.5-.2-2.6-.2-2.5 0-4.2 1.5-4.2 4.2v1.9H7.4v3.3h2.8v9.8H14v-9.8h2.7l.4-3.3z" /></svg>
+        </a>
+        <a href="https://twitter.com/byuidaho" aria-label="X">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 4h4.6l4.1 5.6L17.5 4h2.2l-6 7 6.6 9h-4.6l-4.5-6.1L6 20H3.8l6.4-7.5zM7.1 5.6l9.4 12.8h1.1L8.2 5.6z" /></svg>
+        </a>
+        <a href="https://www.instagram.com/byuidaho/" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zM8 5a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3zM12 7.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zM12 9.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z" /></svg>
+        </a>
+        <a href="https://www.linkedin.com/company/byu-idaho" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM6 10h2.5v8H6zM7.25 6a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8zM10.5 10h2.4v1.1c.4-.7 1.2-1.3 2.4-1.3 2.4 0 2.9 1.6 2.9 3.7V18h-2.5v-4c0-1 0-2.1-1.3-2.1s-1.4 1-1.4 2V18h-2.5z" /></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
