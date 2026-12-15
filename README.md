@@ -75,6 +75,9 @@ To rebuild it automatically while editing the Tailwind demo, run
 `npm run tailwind:watch`. The generated stylesheet is
 `src/unit-2/tailwind/styles.css`.
 
+## AI Usage
+I used AI assistance for planning and brainstorming, HTML structure and formatting, debugging code, tutoring, and identifying opportunities for improvement. AI generated suggestions and feedback that I reviewed and adapted as part of my own development process. I am responsible for the final implementation and understanding of the work submitted.
+
 ## Pages
 
 - [Home](index.html) — portfolio landing page with an accessible inline SVG icon sprite.
