@@ -1,0 +1,60 @@
+.faq {
+  padding: var(--faq-padding) var(--header-padding);
+
+  .faq__container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+    gap: var(--section-gap) var(--section-columns);
+    max-width: var(--header-max-width);
+    margin: 0 auto;
+  }
+
+  .faq__header {
+    grid-column: 1 / -1;
+    max-width: 37rem;
+    margin: 0 auto;
+    text-align: center;
+
+    .tag {
+      margin: 0 auto var(--space-3);
+    }
+  }
+
+  h2 {
+    font-size: var(--faq-title-size);
+    font-weight: var(--weight-semibold);
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  .faq__image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: var(--faq-image-bg);
+    object-fit: cover;
+    object-position: 50% 25%;
+  }
+
+  /* Dark mode */
+  @media (prefers-color-scheme: dark) {
+    img.faq__image {
+      filter: brightness(0.85);
+    }
+  }
+
+  @media (max-width: 800px) {
+    --header-padding: var(--space-3);
+
+    .faq__container {
+      grid-template-columns: 1fr;
+    }
+
+    .faq__image {
+      aspect-ratio: 3 / 1;
+      margin-bottom: calc(-1 * var(--space-5));
+    }
+  }
+}
