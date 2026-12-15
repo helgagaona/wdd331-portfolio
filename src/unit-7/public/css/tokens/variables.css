@@ -1,10 +1,9 @@
-/* Uso de cada token dentro del header */
 :root {
   
-  /* Follows the light/dark setting of the operating system */
+  /* Light and dark mode */
   color-scheme: light dark;
 
-  /* Semantic colors: light-dark(light value, dark value) */
+  /* Colors */
   --color-bg: light-dark(var(--white), var(--blue-900));
   --color-text: light-dark(var(--black), var(--gray-100));
   --color-text-muted: light-dark(var(--gray-600), var(--gray-400));
@@ -32,17 +31,17 @@
   --nav-focus: var(--color-on-brand);
   --nav-border: var(--white-20);
   --nav-size: var(--text-sm);
-  --nav-gap: clamp(var(--space-3), 5vw - 1.75rem, var(--space-9)); /* tighter on tablets so it fits in one row */
+  --nav-gap: clamp(var(--space-3), 5vw - 1.75rem, var(--space-9));
 
   --menu-bg: var(--header-bg);
-  --menu-top: 74px; /* height of the mobile header: 50px logo + padding */
+  --menu-top: 74px;
   --menu-link-size: var(--text-base);
   --menu-shadow: 0 1rem 1.5rem oklch(0 0 0 / 0.25);
 
-  /* Spacing shared by every section; it shrinks by itself on small screens */
-  --section-padding: clamp(var(--space-14), 7vw, var(--space-20)); /* above and below */
-  --section-gap: clamp(var(--space-9), 4vw, var(--space-12)); /* heading to content */
-  --section-columns: clamp(var(--space-9), 5vw, 4.5rem); /* between columns */
+  /* Section spacing */
+  --section-padding: clamp(var(--space-14), 7vw, var(--space-20));
+  --section-gap: clamp(var(--space-9), 4vw, var(--space-12));
+  --section-columns: clamp(var(--space-9), 5vw, 4.5rem);
 
   --hero-bg: var(--color-brand);
   --hero-text: var(--color-on-brand);
@@ -85,7 +84,7 @@
     var(--blue-700)
   );
 
-  /* Dark value differs from the quote section above it */
+  /* Footer */
   --footer-bg: light-dark(var(--blue-300), var(--blue-900));
   --footer-text: var(--color-on-brand);
   --footer-link-hover: var(--blue-100);

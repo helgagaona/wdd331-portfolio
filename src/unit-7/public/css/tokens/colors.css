@@ -4,7 +4,7 @@
   --blue-300: oklch(0.5231 0.1424 248.47);
   --blue-700: oklch(0.4078 0.1339 263.30);
 
-  /* Dark steps, derived from blue-700 */
+  /* Dark blues */
   --blue-800: color-mix(in oklch, var(--blue-700) 60%, black);
   --blue-900: color-mix(in oklch, var(--blue-700) 42%, black);
 
