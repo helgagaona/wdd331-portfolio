@@ -13,151 +13,24 @@ every push to main.
 
 ## Project Structure
 ```
-├── README.md
-├── index.html
-├── package.json
-├── package-lock.json
-├── postcss.config.js
-├── dist/
-│   └── styles.css
-├── css/
-│   ├── main.css
-│   ├── base/
-│   │   ├── elements.css
-│   │   └── reset.css
-│   ├── components/
-│   │   ├── buttons.css
-│   │   ├── cards.css
-│   │   ├── effects.css
-│   │   ├── forms.css
-│   │   ├── nav.css
-│   │   └── units.css
-│   ├── js/
-│   │   └── theme-preference.js
-│   ├── layout/
-│   │   └── primary.css
-│   ├── tokens/
-│   │   ├── colors.css
-│   │   └── variables.css
-│   └── utilities/
-│       └── utilities.css
-├── fonts/
-│   ├── OFL.txt
-│   └── RobotoFlex-VF.ttf
-├── public/
-│   └── files/
-│       ├── U1 - Nested & Custom Properties - Helga Gaona.pdf
-│       ├── U1 - Portfolio.pdf
-│       ├── U2 - Build.pdf
-│       ├── U2 - Layered Components.pdf
-│       └── large-image.avif
-└── src/
-    ├── unit-1/
-    │   ├── unit-1.html
-    │   └── custom-properties/
-    │       ├── index.html
-    │       └── styles.css
-    ├── unit-2/
-    │   ├── unit-2.html
-    │   ├── layered-components/
-    │   │   ├── index.html
-    │   │   └── css/
-    │   │       ├── main.css
-    │   │       ├── base/
-    │   │       │   ├── elements.css
-    │   │       │   └── reset.css
-    │   │       ├── components/
-    │   │       │   ├── buttons.css
-    │   │       │   ├── cards.css
-    │   │       │   ├── forms.css
-    │   │       │   ├── nav.css
-    │   │       │   └── temples.css
-    │   │       ├── layout/
-    │   │       │   └── primary.css
-    │   │       ├── tokens/
-    │   │       │   ├── colors.css
-    │   │       │   └── variables.css
-    │   │       └── utilities/
-    │   │           └── utilities.css
-    │   ├── part-and-slotted/
-    │   │   └── index.html
-    │   ├── postcss-demo/
-    │   │   ├── index.html
-    │   │   ├── .gitignore
-    │   │   ├── package.json
-    │   │   ├── package-lock.json
-    │   │   ├── postcss.config.js
-    │   │   ├── dist/styles.css
-    │   │   ├── images/
-    │   │   │   ├── salt-lake-temple.webp
-    │   │   │   └── washington-dc-temple.webp
-    │   │   └── css/
-    │   │       ├── main.css
-    │   │       ├── base/
-    │   │       │   ├── elements.css
-    │   │       │   └── reset.css
-    │   │       ├── components/
-    │   │       │   └── card.css
-    │   │       ├── layout/
-    │   │       │   ├── chrome.css
-    │   │       │   └── primary.css
-    │   │       ├── tokens/
-    │   │       │   ├── colors.css
-    │   │       │   └── variables.css
-    │   │       └── utilities/
-    │   │           └── utilities.css
-    │   └── tailwind/
-    │       ├── index.html
-    │       ├── input.css
-    │       ├── styles.css
-    │       └── tailwind-demo/
-    │           ├── dist/output.css
-    │           └── src/
-    │               ├── index.html
-    │               └── input.css
-    ├── unit-3/
-    │   ├── unit-3.html
-    │   ├── oklch/
-    │   │   ├── index.html
-    │   │   └── styles.css
-    │   ├── relative-color-syntax/
-    │   │   ├── relative-color-demo.html
-    │   │   └── relative-color-demo.css
-    │   ├── shape-outside/
-    │   │   ├── index.html
-    │   │   ├── shape-outside-demo.html
-    │   │   └── Teaching Video Report - shape outside.pdf
-    │   └── visual-effects/
-    │       └── index.html
-    ├── unit-4/
-    │   ├── unit-4.html
-    │   ├── advanced/
-    │   │   ├── container-demo.html
-    │   │   ├── container-demo.css
-    │   │   ├── sticky-demo.html
-    │   │   └── sticky-demo.css
-    │   ├── anchoring/
-    │   │   ├── index.html
-    │   │   └── styles.css
-    │   ├── grid-layouts/
-    │   │   ├── cards.html
-    │   │   ├── cards.css
-    │   │   ├── editorial.html
-    │   │   └── editorial.css
-    │   └── intrinsic-sizing/
-    │       ├── intrinsic-sizing-demo.html
-    │       ├── intrinsic-sizing-demo-real.html
-    │       ├── intrinsic-sizing-demo-final.html
-    │       ├── intrinsic-sizing-demo-final-final.html
-    │       ├── intrinsic-sizing-demo-helga.html
-    │       └── teachinv video report intrinsitc.pdf
-    └── unit-5/
-        ├── index.html
-        ├── resume.html
-        ├── resume.css
-        ├── variable-font-axes.html
-        ├── variable-font-axes.css
-        └── form-controls.html
+├── index.html        # Catalog homepage
+├── css/              # Shared styles, loaded through main.css
+│   ├── tokens/       # Colors, spacing, and type
+│   ├── base/         # Reset and element defaults
+│   ├── layout/       # Page layout
+│   ├── components/   # Buttons, cards, nav, icons
+│   ├── utilities/    # Helper classes
+│   └── js/           # Theme preference script
+├── fonts/            # Self-hosted Roboto Flex
+├── public/files/     # Reports and images
+└── src/              # Course work, one folder per unit
+    ├── unit-1/       # Custom properties and nesting
+    ├── unit-2/       # Cascade layers, PostCSS, Tailwind
+    ├── unit-3/       # Color and visual effects
+    ├── unit-4/       # Grid, container queries, anchoring
+    ├── unit-5/       # Typography, forms, print resume
+    ├── unit-6/       # Motion and CSS icons
+    └── unit-7/       # Unofficial BYU-Idaho homepage
 ```
 
 ## Typography
@@ -172,22 +45,22 @@ weight, width, and slant axes; its font license is included alongside the file.
 
 ## Build
 
-The PostCSS setup is located in `unit-2/postcss-demo/`. It bundles CSS
+The PostCSS setup is located in `src/unit-2/postcss-demo/`. It bundles CSS
 `@import`s with `postcss-import`, adds vendor prefixes with Autoprefixer, and
 minifies the output with cssnano. It processes
-`unit-2/postcss-demo/css/main.css` into
-`unit-2/postcss-demo/dist/styles.css`.
+`src/unit-2/postcss-demo/css/main.css` into
+`src/unit-2/postcss-demo/dist/styles.css`.
 
 From the repository root, install the demo's dependencies and build its CSS:
 
 ```sh
-cd unit-2/postcss-demo
+cd src/unit-2/postcss-demo
 npm ci
 npm run build
 ```
 
 To rebuild the demo stylesheet automatically while editing its CSS, run
-`npm run watch` from `unit-2/postcss-demo/`.
+`npm run watch` from `src/unit-2/postcss-demo/`.
 
 ## Tailwind CSS
 
@@ -229,5 +102,6 @@ To rebuild it automatically while editing the Tailwind demo, run
 - [Form Control Styling Demo](src/unit-5/form-controls.html)
 - [Resume](src/unit-5/resume.html) — includes print styles in [resume.css](src/unit-5/resume.css) and a styled contact form.
 - [Motion Dashboard](src/unit-6/motion/index.html)
-- [Display Transitions Demo](src/unit-6/demo/index.html) — entry and exit animations with `@starting-style` and `allow-discrete`.
+- [Display Transitions Demo](src/unit-6/starting-style/index.html) — entry and exit animations with `@starting-style` and `allow-discrete`.
 - [Pure CSS Icons Demo](src/unit-6/pure-css-icons/css-icons.html) — border triangles, pseudo-element layers, `currentColor`, and a hamburger-to-close morph with a reduced-motion guard.
+- [Unofficial BYU-Idaho Homepage](src/unit-7/reimagined-home/index.html) — landing page with cascade layers, light and dark themes, and a mobile menu without JavaScript.
