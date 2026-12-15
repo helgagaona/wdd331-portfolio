@@ -1,0 +1,121 @@
+/* Uso de cada token dentro del header */
+:root {
+  
+  /* Follows the light/dark setting of the operating system */
+  color-scheme: light dark;
+
+  /* Semantic colors: light-dark(light value, dark value) */
+  --color-bg: light-dark(var(--white), var(--blue-900));
+  --color-text: light-dark(var(--black), var(--gray-100));
+  --color-text-muted: light-dark(var(--gray-600), var(--gray-400));
+  --color-surface: light-dark(var(--gray-50), var(--blue-800));
+  --color-border: light-dark(var(--gray-100), color-mix(in oklch, var(--blue-700) 80%, black));
+  --color-accent: light-dark(var(--blue-700), var(--blue-100));
+  --color-brand: light-dark(var(--blue-300), var(--blue-800));
+  --color-on-brand: light-dark(var(--white), var(--gray-100));
+
+  --header-bg: var(--color-brand);
+  --header-padding: var(--space-6);
+  --header-max-width: var(--width-xl);
+  --header-item-height: var(--space-9);
+  --header-radius: var(--radius-full);
+  --header-font: var(--font-inter);
+
+  --logo-bg: var(--white);
+  --logo-text: var(--black);
+  --logo-icon: var(--blue-700);
+  --logo-size: var(--text-xl);
+  --logo-accent-font: var(--font-serif);
+
+  --nav-text: var(--color-on-brand);
+  --nav-text-hover: light-dark(var(--blue-700), var(--blue-100));
+  --nav-focus: var(--color-on-brand);
+  --nav-border: var(--white-20);
+  --nav-size: var(--text-sm);
+  --nav-gap: clamp(var(--space-3), 5vw - 1.75rem, var(--space-9)); /* tighter on tablets so it fits in one row */
+
+  --menu-bg: var(--header-bg);
+  --menu-top: 74px; /* height of the mobile header: 50px logo + padding */
+  --menu-link-size: var(--text-base);
+  --menu-shadow: 0 1rem 1.5rem oklch(0 0 0 / 0.25);
+
+  /* Spacing shared by every section; it shrinks by itself on small screens */
+  --section-padding: clamp(var(--space-14), 7vw, var(--space-20)); /* above and below */
+  --section-gap: clamp(var(--space-9), 4vw, var(--space-12)); /* heading to content */
+  --section-columns: clamp(var(--space-9), 5vw, 4.5rem); /* between columns */
+
+  --hero-bg: var(--color-brand);
+  --hero-text: var(--color-on-brand);
+  --hero-padding: var(--section-padding);
+  --hero-title-size: var(--text-4xl);
+  --hero-copy-size: var(--text-lg);
+  --hero-image-height: 34rem;
+  --hero-image-bg: light-dark(var(--blue-100), var(--blue-700));
+  --hero-badge-size: 7.5rem;
+
+  --about-padding: var(--section-padding);
+  --about-title-size: var(--text-3xl);
+  --about-list-size: var(--text-lg);
+  --about-image-bg: light-dark(var(--blue-100), var(--blue-700));
+
+  --campus-bg: var(--color-surface);
+  --campus-padding: var(--section-padding);
+  --campus-title-size: var(--text-2xl);
+
+  --card-bg: var(--color-bg);
+  --card-image-bg: light-dark(var(--blue-100), var(--blue-700));
+  --card-title-size: var(--text-lg);
+  --card-line: var(--color-border);
+
+  --faq-padding: var(--section-padding);
+  --faq-title-size: var(--text-2xl);
+  --faq-image-bg: light-dark(var(--blue-100), var(--blue-700));
+
+  --accordion-title-size: var(--text-base);
+  --accordion-line: var(--color-border);
+  --accordion-line-open: var(--color-accent);
+
+  --connect-bg: var(--color-surface);
+  --connect-padding: var(--section-padding);
+  --connect-quote-size: var(--text-2xl);
+  --connect-image-bg: light-dark(var(--blue-100), var(--blue-700));
+  --connect-logo-bg: var(--blue-300);
+  --connect-line: light-dark(
+    color-mix(in oklch, var(--gray-400) 50%, var(--gray-100)),
+    var(--blue-700)
+  );
+
+  /* Dark value differs from the quote section above it */
+  --footer-bg: light-dark(var(--blue-300), var(--blue-900));
+  --footer-text: var(--color-on-brand);
+  --footer-link-hover: var(--blue-100);
+  --footer-line: var(--white-20);
+
+  --icon-size: var(--space-6);
+  --icon-color: var(--color-accent);
+
+  --btn-1-bg: var(--blue-100);
+  --btn-1-bg-hover: var(--white);
+  --btn-1-text: var(--blue-700);
+  --btn-1-icon: var(--white);
+  --btn-1-icon-bg: var(--blue-700);
+
+  --btn-2-bg: light-dark(var(--white), var(--blue-300));
+  --btn-2-bg-hover: light-dark(
+    var(--blue-700),
+    color-mix(in oklch, var(--blue-300) 85%, black)
+  );
+  --btn-2-text: light-dark(var(--blue-700), var(--white));
+  --btn-2-text-hover: var(--white);
+
+  --btn-3-bg-hover: color-mix(in oklch, var(--color-accent) 12%, transparent);
+  --btn-3-border: var(--color-border);
+  --btn-3-text: var(--color-text);
+  --btn-3-icon-bg: light-dark(var(--blue-700), var(--blue-300));
+
+  --btn-4-bg: light-dark(var(--blue-700), var(--blue-300));
+  --btn-4-bg-hover: color-mix(in oklch, var(--btn-4-bg) 85%, black);
+  --btn-4-text: var(--white);
+  --btn-4-icon: var(--blue-700);
+  --btn-4-icon-bg: var(--white);
+}

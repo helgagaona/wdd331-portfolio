@@ -1,0 +1,23 @@
+@layer tokens, base, layout, components, utilities;
+
+@import url('./tokens/colors.css') layer(tokens);
+@import url('./tokens/variables.css') layer(tokens);
+
+@import url('./base/reset.css') layer(base);
+@import url('./base/elements.css') layer(base);
+
+@import url('./layout/header.css') layer(layout);
+@import url('./layout/hero.css') layer(layout);
+@import url('./layout/about.css') layer(layout);
+@import url('./layout/campus.css') layer(layout);
+@import url('./layout/faq.css') layer(layout);
+@import url('./layout/connect.css') layer(layout);
+@import url('./layout/footer.css') layer(layout);
+
+@import url('./components/accordion.css') layer(components);
+@import url('./components/cards.css') layer(components);
+@import url('./components/buttons.css') layer(components);
+@import url('./components/navigation.css') layer(components);
+@import url('./components/icons.css') layer(components);
+@import url('./components/tags.css') layer(components);
+
