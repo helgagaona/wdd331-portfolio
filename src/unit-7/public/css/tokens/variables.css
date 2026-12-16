@@ -8,7 +8,7 @@
   --color-text: light-dark(var(--black), var(--gray-100));
   --color-text-muted: light-dark(var(--gray-600), var(--gray-400));
   --color-surface: light-dark(var(--gray-50), var(--blue-800));
-  --color-border: light-dark(var(--gray-100), color-mix(in oklch, var(--blue-700) 80%, black));
+  --color-border: light-dark(var(--gray-100), color-mix(in oklch, var(--blue-300) 75%, black));
   --color-accent: light-dark(var(--blue-700), var(--blue-100));
   --color-brand: light-dark(var(--blue-300), var(--blue-800));
   --color-on-brand: light-dark(var(--white), var(--gray-100));
@@ -93,28 +93,25 @@
   --icon-size: var(--space-6);
   --icon-color: var(--color-accent);
 
-  --btn-1-bg: var(--blue-100);
-  --btn-1-bg-hover: var(--white);
-  --btn-1-text: var(--blue-700);
+  --btn-1-bg: light-dark(var(--white), var(--blue-100));
+  --btn-1-bg-hover: light-dark(var(--gray-50), var(--white));
+  --btn-1-text: light-dark(var(--blue-300), var(--blue-700));
   --btn-1-icon: var(--white);
-  --btn-1-icon-bg: var(--blue-700);
+  --btn-1-icon-bg: light-dark(var(--blue-300), var(--blue-700));
 
   --btn-2-bg: light-dark(var(--white), var(--blue-300));
-  --btn-2-bg-hover: light-dark(
-    var(--blue-700),
-    color-mix(in oklch, var(--blue-300) 85%, black)
-  );
-  --btn-2-text: light-dark(var(--blue-700), var(--white));
+  --btn-2-bg-hover: color-mix(in oklch, var(--blue-300) 85%, black);
+  --btn-2-text: light-dark(var(--blue-300), var(--white));
   --btn-2-text-hover: var(--white);
 
   --btn-3-bg-hover: color-mix(in oklch, var(--color-accent) 12%, transparent);
   --btn-3-border: var(--color-border);
   --btn-3-text: var(--color-text);
-  --btn-3-icon-bg: light-dark(var(--blue-700), var(--blue-300));
+  --btn-3-icon-bg: var(--blue-300);
 
-  --btn-4-bg: light-dark(var(--blue-700), var(--blue-300));
+  --btn-4-bg: var(--blue-300);
   --btn-4-bg-hover: color-mix(in oklch, var(--btn-4-bg) 85%, black);
   --btn-4-text: var(--white);
-  --btn-4-icon: var(--blue-700);
+  --btn-4-icon: light-dark(var(--blue-300), var(--blue-700));
   --btn-4-icon-bg: var(--white);
 }
